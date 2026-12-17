@@ -1,0 +1,174 @@
+{
+  "username": "chuakhaiyi",
+  "name": "Louis",
+  "role": "Full stack developer who builds cinematic portfolio sites",
+  "location": "Johor Bahru, Johor",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "x": 0.5,
+    "y": 0.45,
+    "size": 0.8
+  },
+  "about": [
+    {
+      "message": "feat: building animated GitHub profile cards",
+      "date": "today"
+    },
+    {
+      "message": "learn: WebGL shaders and GSAP scroll timelines",
+      "date": "this week"
+    },
+    {
+      "message": "ship: MediSync, an AI nurse app for patients at home",
+      "date": "last month"
+    },
+    {
+      "message": "init: wrote my first line of code",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Three.js",
+      "icon": "threedotjs"
+    },
+    {
+      "name": "GSAP",
+      "icon": "gsap"
+    },
+    {
+      "name": "Vite",
+      "icon": "vite"
+    },
+    {
+      "name": "HTML",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Kotlin",
+      "icon": "kotlin"
+    },
+    {
+      "name": "Figma",
+      "icon": "figma"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "VS Code",
+      "icon": "visualstudiocode"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Ledge",
+      "url": "https://github.com/chuakhaiyi/Ledge-releases",
+      "description": "Sticky notes that live on the edge of your Windows screen. Keyboard-driven, private, no cloud.",
+      "language": "C#",
+      "tags": [
+        "windows",
+        "wpf",
+        "productivity"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/chuakhaiyi/Portfolio",
+      "description": "My cinematic portfolio site with scroll-driven motion.",
+      "language": "TypeScript",
+      "tags": [
+        "portfolio",
+        "motion",
+        "web"
+      ]
+    },
+    {
+      "name": "MediSync",
+      "url": "https://github.com/chuakhaiyi/MediSync",
+      "description": "Android app with a multi-agent AI nurse that helps discharged patients recover at home.",
+      "language": "Kotlin",
+      "tags": [
+        "android",
+        "ai-agents",
+        "health"
+      ]
+    },
+    {
+      "name": "Smart-Budget-Planner",
+      "url": "https://github.com/chuakhaiyi/Smart-Budget-Planner",
+      "description": "Machine learning app that predicts savings potential and spending, served with Streamlit.",
+      "language": "Python",
+      "tags": [
+        "ml",
+        "streamlit",
+        "finance"
+      ]
+    },
+    {
+      "name": "shortsqueue-site",
+      "url": "https://github.com/chuakhaiyi/shortsqueue-site",
+      "description": "Home page and privacy policy for ShortsQueue.",
+      "language": "HTML",
+      "tags": [
+        "landing",
+        "static"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/chuakhaiyi",
+      "icon": "github"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:yiclouis0702@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://github.com/chuakhaiyi/Portfolio",
+      "icon": "portfolio"
+    },
+    {
+      "label": "Repos",
+      "url": "https://github.com/chuakhaiyi?tab=repositories",
+      "icon": "repos"
+    }
+  ]
+}
